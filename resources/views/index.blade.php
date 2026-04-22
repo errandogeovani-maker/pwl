@@ -20,7 +20,7 @@
                 <th>Tempat Lahir</th>
                 <th>Alamat</th>
                 <th>Asal SMA/SMK</th>
-                <th>Id Jurusan</th>
+                
                 <th class="text-center">Aksi</th>
             </thead>
             @foreach ($mahasiswa as $nomor => $m)
@@ -32,7 +32,7 @@
                 <td>{{$m->tempat_lahir}}</td>
                 <td>{{$m->alamat}}</td>
                 <td>{{$m->asal}}</td>
-                <td>{{$m->id_jurusan}}</td>
+                
                 <td>
                     <div class="d-flex justify-content-center gap-2">
                     <form action="{{ action([App\Http\Controllers\MahasiswaController::class, 'destroy'], [$m->id]) }}" method="post">

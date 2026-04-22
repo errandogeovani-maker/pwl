@@ -42,10 +42,7 @@
                 <label for="exampleFormControlInput1" class="form-label">Asal SMA/SMK</label>
                 <input type="Text" name="asal" class="form-control" value="{{ $mahasiswa->asal }}" placeholder="Masukkan Asal SMA/SMK Anda">
             </div>
-            <div class="mb-3 w-25">
-                <label for="exampleFormControlInput1" class="form-label">ID Jurusan</label>
-                <input type="Text" name="id_jurusan" class="form-control" value="{{ $mahasiswa->id_jurusan }}" placeholder="Masukkan ID Jurusan Anda">
-            </div>
+
             
             <button class="btn btn-primary" type="submit" value="add">Submit</button>
             <button class="btn btn-danger" type="reset" value="clear">Clear</button>
